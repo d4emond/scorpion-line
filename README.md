@@ -1,6 +1,20 @@
-# Scorpion
+<h1 align="center">Scorpion</h1>
 
-**Scorpion** is a PID line follower robot built around an Arduino Nano and an 8-channel QTR sensor bar, made by **D43m0nd**.
+<p align="center">
+  <b>PID line follower robot</b> with an Arduino Nano, a QTR-8A sensor bar and a suction fan<br>
+  Made by <b>D43m0nd</b>
+</p>
+
+<p align="center">
+  <a href="#3d-model">3D model</a> ·
+  <a href="#what-is-inside">Parts</a> ·
+  <a href="#wiring">Wiring</a> ·
+  <a href="#pcb">PCB</a> ·
+  <a href="#3d-printed-parts">3D printing</a> ·
+  <a href="#upload-the-code">Code</a> ·
+  <a href="#commands">Commands</a> ·
+  <a href="#tuning">Tuning</a>
+</p>
 
 <p align="center">
   <img src="images/robot.png" alt="Scorpion line follower robot" width="100%">
@@ -26156,14 +26170,18 @@ Two layers, 101.6 × 86.4 mm. Everything is in the [PCB](PCB) folder:
 
 ## 3D printed parts
 
+<p align="center">
+  <img src="images/parts.png" alt="The 3D printed parts" width="80%">
+</p>
+
 | File | Size (mm) | What it is |
 |---|---|---|
-| [laardugui.stl](3D_files/laardugui.stl) | Ø17 × 40 | The wheel, print two. The tyre goes over it |
-| [Holhivch.stl](3D_files/Holhivch.stl) | Ø10 × 9 | Bearing sleeve |
-| [impeller_fan.stl](3D_files/impeller_fan.stl) | Ø34 × 9 | Fan wheel with 5 blades |
-| [impeller_base_1.stl](3D_files/impeller_base_1.stl) | 50.4 × 50.4 × 14.2 | Fan motor holder with four legs |
-| [impeller_base_2.stl](3D_files/impeller_base_2.stl) | Ø19.7 × 9.5 | Hub for the fan |
-| [suction_base.stl](3D_files/suction_base.stl) | 46.2 × 48.5 × 0.6 | Thin plate under the board |
+| [laardugui.stl](3D_files/parts/laardugui.stl) | Ø17 × 40 | The wheel, print two. The tyre goes over it |
+| [Holhivch.stl](3D_files/parts/Holhivch.stl) | Ø10 × 9 | Bearing sleeve |
+| [impeller_fan.stl](3D_files/parts/impeller_fan.stl) | Ø34 × 9 | Fan wheel with 5 blades |
+| [impeller_base_1.stl](3D_files/parts/impeller_base_1.stl) | 50.4 × 50.4 × 14.2 | Fan motor holder with four legs |
+| [impeller_base_2.stl](3D_files/parts/impeller_base_2.stl) | Ø19.7 × 9.5 | Hub for the fan |
+| [suction_base.stl](3D_files/parts/suction_base.stl) | 46.2 × 48.5 × 0.6 | Thin plate under the board |
 
 ## Upload the code
 
@@ -26216,13 +26234,10 @@ Example: `p`, `u`, `u` raises Kp by two steps, from 0.15 to 0.21.
 
 ## Files
 
-```
-LineFollower/
-  LineFollower.ino       robot code
-3D_files/
-  Scorpion_robot.stl     complete robot
-  Scorpion_robot.glb     complete robot with colours
-  other .stl files       printed parts
-PCB/                     board files (KiCad, Gerber, schematic)
-images/                  pictures for this page
-```
+| Folder | What is in it |
+|---|---|
+| [LineFollower](LineFollower) | The robot code |
+| [3D_files](3D_files) | The complete robot, as STL and with colours as GLB |
+| [3D_files/parts](3D_files/parts) | The parts to print |
+| [PCB](PCB) | KiCad project, Gerber zip, schematic |
+| [images](images) | Pictures for this page |

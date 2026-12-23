@@ -1,0 +1,12 @@
+# KiCad
+*-backups/
+*.kicad_prl
+fp-info-cache
+~*.lck
+
+# Arduino
+build/
+
+# System
+.DS_Store
+Thumbs.db
