@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name "scorpion_line")(type "KiCad")(uri "${KIPRJMOD}/scorpion_line.pretty")(options "")(descr "Parts of the scorpion_line board"))
+)
