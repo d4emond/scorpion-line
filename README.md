@@ -26117,7 +26117,7 @@ endsolid Scorpion
 | TB6612FNG module | Drives both motors |
 | 2 × N20 metal gear motor with bracket | One for each wheel |
 | 5 V regulator | Makes 5 V from the battery |
-| 2S LiPo battery, 7.4 V | Power for the motors and the regulator |
+| LiPo battery | Power for the motors and the regulator. The BATTERY header is marked 7.4 V |
 | Bluetooth module (BL header) | Tuning without a cable |
 | Suction fan with ESC (optional) | Presses the robot onto the track. The sketch does not drive it yet. |
 
