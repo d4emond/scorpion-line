@@ -29529,12 +29529,16 @@ PWMA, PWMB and STBY of the driver are tied to 5 V. The battery goes straight to 
 |:---:|:---:|
 | <img src="PCB/board_top.png" alt="Top side of the board" width="400"> | <img src="PCB/board_bottom.png" alt="Bottom side of the board" width="400"> |
 
-Two layers, 101.6 × 86.4 mm, revision 2. It has four M3 mounting holes (MH1 to MH4), one near each corner and mirrored left to right:
+Two layers, 101.6 × 86.4 mm, revision 2. It has eight M3 holes, all mirrored left to right:
 
 | Hole | From the centre line | From the front edge |
 |---|---|---|
-| MH1, MH2 (front) | 27.65 mm left and right | 3.98 mm |
-| MH3, MH4 (rear) | 46.65 mm left and right | 79.68 mm |
+| MH1, MH2 (front corners) | 27.65 mm left and right | 3.98 mm |
+| MH3, MH4 (rear corners) | 46.65 mm left and right | 79.68 mm |
+| MH5, MH6 (fan, front) | 15.56 mm left and right | 38.47 mm |
+| MH7, MH8 (fan, rear) | 15.56 mm left and right | 69.59 mm |
+
+The four fan holes sit on a 44 mm circle around the middle of the 35 mm fan opening, so all four legs of the fan holder can be screwed down. The first board had only three, and they were not centred on the opening.
 
 Each hole is 3.2 mm wide and has a copper-free circle of 8 mm, so a 7 mm washer never touches a track. Both sides have a ground fill, and the battery tracks are 1.5 mm wide. The connections are the same as on the first board.
 
