@@ -1,6 +1,6 @@
 # scorpion_line main board: connections
 
-Two-layer board, 101.6 × 86.4 mm. Redrawn from the finished board.
+Two-layer board, 101.6 × 86.4 mm, revision 2. Same connections as the first board, with four M3 mounting holes (MH1 to MH4), a ground fill on both sides and wider battery tracks.
 
 ## Connections
 
@@ -56,10 +56,11 @@ No track: Arduino Nano 3V3, Arduino Nano REF, Arduino Nano VIN, Arduino Nano RST
 | J8 | Mbaruun | 2 × 3 pin header, right motor and encoder |
 | J9 | Mzuun | 2 × 3 pin header, left motor and encoder |
 | J10 | BATTERY | 2-pin battery header, 7.4 V |
+| MH1 to MH4 | circles | M3 mounting holes, 3.2 mm, not connected |
 
 ## Check on the real board
 
-- **Two ground tracks are hidden under the driver module** and were filled in from the pin names: driver pin 8 (GND, left side) and R_SENS pin GND. Check both against GND with a multimeter.
+- **Two ground connections** under the driver module (driver pin 8 and R_SENS GND) were hidden on the first board and filled in from the pin names. If you still have the first board, check both against GND with a multimeter.
 - **Screw holes** were measured around the screw heads, so they can be off by about 0.4 mm. Print `print_check_1to1.pdf` at 100 % and lay the board on it before ordering.
 - **Right motor outputs are swapped** between the driver and the connector labels: driver BO2 goes to the pin marked BO1, and BO1 to the pin marked BO2. This only changes the direction of rotation.
 - **The battery is connected directly.** There is no switch, fuse or reverse-polarity protection on the board.
